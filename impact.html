@@ -1,0 +1,186 @@
+  <!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Impact of Gen-Z Protests — Nepal Gen-Z Journal</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  /* --- GENERAL STYLES --- */
+  body {
+    margin:0;
+    font-family:Inter,system-ui,Arial;
+    background: linear-gradient(to bottom, #0b0b0c, #1a1a1a);
+    color:#fff;
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  a{text-decoration:none;color:#e33b2d;}
+  nav {
+    background:#111;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 20px;
+    position:sticky;
+    top:0;
+    z-index:100;
+  }
+  nav .logo{font-weight:700;font-size:18px;color:#fff;}
+  nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0;flex-wrap:wrap;}
+  nav ul li a{color:#fff;font-weight:500;}
+  nav ul li a:hover{color:#e33b2d;}
+
+  .wrap{max-width:1100px;margin:0 auto;padding:18px;}
+  h1{text-align:center;font-size:clamp(28px,5vw,42px);margin-bottom:10px;}
+  p.subtitle{text-align:center;color:#cdd1d6;margin-bottom:40px;font-size:16px;}
+
+  /* --- IMPACT GRID --- */
+  .impact-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+    margin-top:20px;
+  }
+  .card{
+    background: rgba(30,30,30,0.6);
+    border-radius: 15px;
+    padding: 25px 20px;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(227,59,45,0.4);
+    position:relative;
+    overflow:hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+  }
+  .card:hover{
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(227,59,45,0.5);
+    border-color:#e33b2d;
+  }
+  .card h3{
+    margin: 0 0 12px;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:18px;
+  }
+  .card h3 i{
+    font-size:20px;
+    color:#e33b2d;
+    animation: iconBounce 2s infinite;
+  }
+  .card p{margin:0;color:#cdd1d6;font-size:14px;line-height:1.5;}
+
+  /* ICON ANIMATION */
+  @keyframes iconBounce{
+    0%,100%{transform: translateY(0);}
+    50%{transform: translateY(-5px);}
+  }
+
+  /* Fade in on scroll */
+  .card{opacity:0;transform: translateY(20px);transition: all 0.8s ease;}
+  .card.show{opacity:1;transform: translateY(0);}
+
+  /* --- FOOTER --- */
+  footer{
+    margin-top:50px;
+    padding:25px;
+    text-align:center;
+    font-size:14px;
+    color:#cdd1d6;
+    background:#111;
+  }
+  .social{margin-top:12px;}
+  .social a{margin:0 8px;color:#e33b2d;font-weight:600;}
+
+  /* --- RESPONSIVE --- */
+  @media(max-width:768px){
+    .impact-grid{grid-template-columns:1fr;}
+  }
+
+  /* --- PARALLAX EFFECT --- */
+  body::before{
+    content:'';
+    position:fixed;
+    top:0;left:0;
+    width:100%;height:100%;
+    background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1950&q=80') center center/cover no-repeat;
+    z-index:-1;
+    opacity:0.05;
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Nepal Gen-Z Journal</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="impact.html">Impact</a></li>
+    <li><a href="timeline.html">Timeline</a></li>
+    <li><a href="about.html">About Author</a></li>
+    <li><a href="sources.html">Sources</a></li>
+  </ul>
+</nav>
+
+<div class="wrap">
+  <h1>Impact of the Gen-Z Protests</h1>
+  <p class="subtitle">A detailed and interactive overview of social, political, and economic consequences.</p>
+
+  <div class="impact-grid">
+    <div class="card"><h3><i class="fas fa-heartbeat"></i> Human Cost</h3>
+      <p>At least 72 activists lost their lives and hundreds were injured due to clashes with authorities. Families and communities were deeply affected.</p>
+    </div>
+    <div class="card"><h3><i class="fas fa-balance-scale"></i> Policy Change</h3>
+      <p>The government withdrew the proposed social media ban after overwhelming youth and citizen pressure, showing the power of civic action.</p>
+    </div>
+    <div class="card"><h3><i class="fas fa-chart-line"></i> Economic Disruption</h3>
+      <p>Shops, transportation, and businesses were closed for several days, leading to significant economic losses nationwide.</p>
+    </div>
+    <div class="card"><h3><i class="fas fa-graduation-cap"></i> Education Impact</h3>
+      <p>Schools and universities were temporarily closed, impacting students' academic schedules.</p>
+    </div>
+    <div class="card"><h3><i class="fas fa-users"></i> Political Awareness</h3>
+      <p>Gen-Z emerged as a politically conscious generation, actively engaging in discussions about democracy, freedom, and civic rights.</p>
+    </div>
+    <div class="card"><h3><i class="fas fa-broadcast-tower"></i> Media Coverage</h3>
+      <p>The protests received extensive coverage on social and mainstream media, amplifying the youth’s voice and concerns.</p>
+    </div>
+    <div class="card"><h3><i class="fas fa-globe"></i> National Solidarity</h3>
+      <p>The movement united citizens across ethnic, geographic, and political lines, fostering a sense of national solidarity.</p>
+    </div>
+    <div class="card"><h3><i class="fas fa-eye"></i> International Attention</h3>
+      <p>Global media reported on the protests, highlighting the challenges of youth activism and democratic engagement in Nepal.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div>© 2025 · Prepared & Presented by <strong>Biraj Subedi</strong></div>
+  <div class="social">
+    <a href="https://instagram.com/yourprofile" target="_blank">Facebook</a> |
+    <a href="https://twitter.com/yourprofile" target="_blank">Twitter</a> |
+    <a href="https://youtube.com/yourchannel" target="_blank">Instagram</a> |
+    <a href="mailto:birajbiraj321@gmail.com">Email</a>
+  </div>
+</footer>
+
+<script>
+  // Scroll fade-in animation
+  const cards = document.querySelectorAll('.card');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('show');
+      }
+    });
+  }, {threshold: 0.2});
+
+  cards.forEach(card => observer.observe(card));
+</script>
+
+</body>
+</html>

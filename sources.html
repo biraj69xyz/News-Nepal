@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Sources — Nepal Gen-Z Journal</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  body{
+    margin:0;
+    font-family:Inter,system-ui,Arial;
+    background:#0b0b0c;
+    color:#fff;
+    line-height:1.6;
+  }
+  a{text-decoration:none;color:#e33b2d;}
+  nav{
+    background:#111;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 20px;
+    position:sticky;
+    top:0;
+    z-index:100;
+  }
+  nav .logo{font-weight:700;font-size:18px;color:#fff;}
+  nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0;flex-wrap:wrap;}
+  nav ul li a{color:#fff;font-weight:500;}
+  nav ul li a:hover{color:#e33b2d;}
+
+  .wrap{max-width:1100px;margin:0 auto;padding:18px;}
+  h1{text-align:center;font-size:clamp(28px,5vw,42px);margin-bottom:10px;}
+  p.subtitle{text-align:center;color:#cdd1d6;margin-bottom:40px;font-size:16px;}
+
+  /* --- SOURCES GRID --- */
+  .sources-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:25px;
+    margin-top:30px;
+  }
+  .source-card{
+    background: rgba(30,30,30,0.6);
+    border-radius: 15px;
+    padding: 20px;
+    backdrop-filter: blur(8px);
+    border:1px solid rgba(227,59,45,0.4);
+    text-align:center;
+    transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+    cursor:pointer;
+    opacity:0;
+    transform: translateY(20px);
+  }
+  .source-card.show{
+    opacity:1;
+    transform: translateY(0);
+  }
+  .source-card:hover{
+    transform: translateY(-10px) scale(1.05);
+    box-shadow:0 12px 25px rgba(227,59,45,0.5);
+    border-color:#e33b2d;
+  }
+  .source-card img{
+    width:80px;
+    height:80px;
+    object-fit:contain;
+    margin-bottom:15px;
+  }
+  .source-card h3{
+    margin:0 0 8px;
+    font-size:16px;
+    color:#fff;
+  }
+  .source-card a{
+    color:#e33b2d;
+    font-size:14px;
+    word-break: break-word;
+  }
+
+  footer{
+    margin-top:50px;
+    padding:25px;
+    text-align:center;
+    font-size:14px;
+    color:#cdd1d6;
+    background:#111;
+  }
+  .social{margin-top:12px;}
+  .social a{margin:0 8px;color:#e33b2d;font-weight:600;}
+
+  @media(max-width:768px){
+    .sources-grid{grid-template-columns:repeat(auto-fit,minmax(140px,1fr));}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Nepal Gen-Z Journal</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="impact.html">Impact</a></li>
+    <li><a href="timeline.html">Timeline</a></li>
+    <li><a href="about.html">About Author</a></li>
+    <li><a href="sources.html">Sources</a></li>
+  </ul>
+</nav>
+
+<div class="wrap">
+  <h1>Sources & References</h1>
+  <p class="subtitle">Trusted media and official sources used to prepare this documentation.</p>
+
+  <div class="sources-grid">
+    <div class="source-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTugVg_ze0Xoo8x038gkD27sU4OYZoAiSN8vg&s" alt="Kathmandu Post">
+      <h3>The Kathmandu Post</h3>
+      <a href="https://www.kathmandupost.com/" target="_blank">Visit Site</a>
+    </div>
+    <div class="source-card">
+      <img src="https://nepalrepublicmedia.com/assets/images/logo.png" alt="Republica">
+      <h3>Republica</h3>
+      <a href="https://myrepublica.nagariknetwork.com/ target="_blank">Visit Site</a>
+    </div>
+    <div class="source-card">
+      <img src="https://scontent.fktm6-1.fna.fbcdn.net/v/t39.30808-6/535876302_1201453021999630_207628458272938641_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=_2aS27WfMvYQ7kNvwEE7ScZ&_nc_oc=AdnrudXf2mKhwFG2KMc9jBlqG1tjH5Ut-U1PqydC_iE9dCDlU_s08m5fSmb2gNZTLZG15hF4dTG8kNIh52c3uEn_&_nc_zt=23&_nc_ht=scontent.fktm6-1.fna&_nc_gid=KRDxx4vWEOkq3RHLbjlsGw&oh=00_AfZIbtwuhADzkDABUfUUS48YWlU7XcFTDK0PMDGH_XftMw&oe=68C71D3B" alt="Nepal News">
+      <h3>Nepal News</h3>
+      <a href="https://nepalnews.com/" target="_blank">Visit Site</a>
+    </div>
+    <div class="source-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTfaKU2_O5znIP0U87u4-rP6q1osAxH9Xdzg&s">
+      <h3>OnlineKhabar</h3>
+      <a href="https://www.onlinekhabar.com/" target="_blank">Visit Site</a>
+    </div>
+    <div class="source-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Kantipur_TV_new_logo.png">
+      <h3>Social Media Coverage</h3>
+      <a href="https://www.facebook.com/share/18NdS8wUrW/" target="_blank">Visit Page</a>
+    </div>
+    <div class="source-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/YouTube_Logo_2017.svg/200px-YouTube_Logo_2017.svg.png" alt="YouTube Sources">
+      <h3>YouTube Video Sources</h3>
+      <a href="https://www.youtube.com/live/jrVM30HL-4A?si=DY8VaIi5futOGI-o" target="_blank">Visit Playlist</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div>© 2025 · Prepared & Presented by <strong>Biraj Subedi</strong></div>
+  <div class="social">
+    <a href="https://instagram.com/yourprofile" target="_blank">Facebook</a> |
+    <a href="https://twitter.com/yourprofile" target="_blank">Twitter</a> |
+    <a href="https://youtube.com/yourchannel" target="_blank">Instagram</a> |
+    <a href="mailto:birajbiraj321@gmail.com">Email</a>
+  </div>
+</footer>
+
+<script>
+  // Scroll fade-in animation
+  const cards = document.querySelectorAll('.source-card');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('show');
+      }
+    });
+  }, {threshold: 0.2});
+
+  cards.forEach(card => observer.observe(card));
+</script>
+
+</body>
+</html>

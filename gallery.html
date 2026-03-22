@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Gallery — Nepal Gen-Z Journal</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  body{
+    margin:0;
+    font-family:Inter,system-ui,Arial;
+    background:#0b0b0c;
+    color:#fff;
+    line-height:1.6;
+    overflow-x:hidden;
+    perspective:1000px;
+  }
+  a{text-decoration:none;color:#e33b2d;}
+  nav{
+    background:#111;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 20px;
+    position:sticky;
+    top:0;
+    z-index:100;
+    box-shadow:0 2px 8px rgba(0,0,0,0.5);
+  }
+  nav .logo{font-weight:700;font-size:18px;color:#fff;}
+  nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0;flex-wrap:wrap;}
+  nav ul li a{color:#fff;font-weight:500;}
+  nav ul li a:hover{color:#e33b2d;}
+
+  .wrap{max-width:1200px;margin:0 auto;padding:18px;}
+  h1{text-align:center;font-size:clamp(28px,5vw,42px);margin-bottom:10px;}
+  p.subtitle{color:#cdd1d6;text-align:center;margin-bottom:40px;font-size:16px;}
+
+  /* --- Gallery Grid --- */
+  .gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:20px;
+    perspective:1200px;
+  }
+  .gallery-item{
+    position:relative;
+    border-radius:14px;
+    overflow:hidden;
+    transition:transform 0.4s ease, box-shadow 0.4s ease;
+    transform-style: preserve-3d;
+  }
+  .gallery-item img,
+  .gallery-item video{
+    width:100%;
+    height:100%;
+    border-radius:14px;
+    object-fit:cover;
+    cursor:pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.4s ease;
+  }
+  .gallery-item:hover{
+    transform:rotateY(15deg) rotateX(10deg) scale(1.05);
+    box-shadow:0 15px 30px rgba(227,59,45,0.6);
+  }
+  .gallery-item:hover img,
+  .gallery-item:hover video{
+    filter:brightness(1.2) drop-shadow(0 0 20px #e33b2d);
+  }
+
+  /* --- Lightbox --- */
+  .lightbox{
+    position:fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    background:rgba(0,0,0,0.95);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    gap:12px;
+    z-index:200;
+    padding:20px;
+    backdrop-filter:blur(8px);
+  }
+  .lightbox img,
+  .lightbox video{
+    max-width:90%;
+    max-height:80%;
+    border-radius:14px;
+    box-shadow:0 0 25px #e33b2d;
+  }
+  .lightbox:target{
+    display:flex;
+  }
+
+  .mute-btn{
+    background:#e33b2d;
+    color:#fff;
+    border:none;
+    padding:8px 14px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    font-size:14px;
+    transition:0.3s;
+  }
+  .mute-btn:hover{
+    background:#ff6a5c;
+  }
+
+  /* --- Footer --- */
+  footer{
+    margin-top:50px;
+    padding:25px;
+    text-align:center;
+    font-size:14px;
+    color:#cdd1d6;
+    background:#111;
+  }
+  .social{margin-top:12px;}
+  .social a{margin:0 8px;color:#e33b2d;font-weight:600;}
+
+  @media(max-width:768px){
+    .gallery-grid{grid-template-columns:1fr;}
+  }
+
+  /* --- Futuristic Particles --- */
+  .particle{
+    position:absolute;
+    background:#e33b2d;
+    border-radius:50%;
+    opacity:0.4;
+    animation:float 10s infinite;
+    z-index:-1;
+    mix-blend-mode:screen;
+  }
+  @keyframes float{
+    0%{transform:translateY(0) translateX(0);}
+    50%{transform:translateY(-60px) translateX(30px);}
+    100%{transform:translateY(0) translateX(0);}
+  }
+
+  /* --- Neon Title Glow --- */
+  h1{
+    text-shadow: 0 0 8px #e33b2d, 0 0 16px #ff6a5c, 0 0 24px #e33b2d;
+  }
+
+  /* --- Subtitle Animated Glow --- */
+  p.subtitle{
+    background:linear-gradient(90deg, #e33b2d, #ff6a5c, #ff2d6a);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:glowText 3s infinite linear alternate;
+  }
+  @keyframes glowText{
+    0%{background-position:0%;}
+    100%{background-position:200%;}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Nepal Gen-Z Journal</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="impact.html">Impact</a></li>
+    <li><a href="timeline.html">Timeline</a></li>
+    <li><a href="about.html">About Author</a></li>
+    <li><a href="sources.html">Sources</a></li>
+  </ul>
+</nav>
+
+<div class="wrap">
+  <h1>Photos & Videos</h1>
+  <p class="subtitle">Dive into these vibrant highlights of Nepal’s Gen-Z protests — each image and video brings the spirit of youth, courage, and change to life.</p>
+
+  <div class="gallery-grid">
+    <!-- Images -->
+    <a href="#img1" class="gallery-item"><img src="Thousands of Gen Z protesters gathered in Maitighar to protest against corruption and the govern.jpg" alt="Protest photo 1"></a>
+    <a href="#img2" class="gallery-item"><img src="https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2025/09/nepal-protest-1757323489.jpg" alt="Protest photo 2"></a>
+    <a href="#img3" class="gallery-item"><img src="https://static.independent.co.uk/2025/09/08/14/21/TOPSHOT-NEPAL-POLITICS-INTERNET-LAW-PROTEST-e48m7h94.jpeg" alt="Protest photo 3"></a>
+    <a href="#img4" class="gallery-item"><img src="https://asianews.network/wp-content/uploads/bfi_thumb/thumb-17-7l6v88jx6i3cozhsdjp981xox4np1rvjazavq2ifrk0.jpg" alt="Protest photo 4"></a>
+    <a href="#img5" class="gallery-item"><img src="https://s.france24.com/media/display/4f52af6e-8cee-11f0-a11d-005056a97e36/w:1280/p:3x4/b366c71f70e556776f97d520d541331185b7ba38.jpg" alt="Protest photo 5"></a>
+
+    <!-- Videos -->
+    <a href="#vid1" class="gallery-item"><video autoplay muted loop playsinline poster="video1-poster.jpg" src="SnapSave_App_1320836839376446_1080p.mp4"></video></a>
+    <a href="#vid2" class="gallery-item"><video autoplay muted loop playsinline poster="video2-poster.jpg" src="Nepal’s parliament is on fire, marking a new beginning. 🔥.mp4"></video></a>
+    <a href="#vid3" class="gallery-item"><video autoplay muted loop playsinline poster="video3-poster.jpg" src="Facebook Story.mp4"></video></a>
+  </div>
+</div>
+
+<!-- Lightbox for images -->
+<div id="img1" class="lightbox"><a href="#"><img src="Thousands of Gen Z protesters gathered in Maitighar to protest against corruption and the govern.jpg" alt="Protest photo 1"></a></div>
+<div id="img2" class="lightbox"><a href="#"><img src="https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2025/09/nepal-protest-1757323489.jpg" alt="Protest photo 2"></a></div>
+<div id="img3" class="lightbox"><a href="#"><img src="https://static.independent.co.uk/2025/09/08/14/21/TOPSHOT-NEPAL-POLITICS-INTERNET-LAW-PROTEST-e48m7h94.jpeg" alt="Protest photo 3"></a></div>
+<div id="img4" class="lightbox"><a href="#"><img src="https://asianews.network/wp-content/uploads/bfi_thumb/thumb-17-7l6v88jx6i3cozhsdjp981xox4np1rvjazavq2ifrk0.jpg" alt="Protest photo 4"></a></div>
+<div id="img5" class="lightbox"><a href="#"><img src="https://s.france24.com/media/display/4f52af6e-8cee-11f0-a11d-005056a97e36/w:1280/p:3x4/b366c71f70e556776f97d520d541331185b7ba38.jpg" alt="Protest photo 5"></a></div>
+
+<!-- Lightbox for videos with auto mute/unmute -->
+<div id="vid1" class="lightbox">
+  <video id="lightVideo1" src="SnapSave_App_1320836839376446_1080p.mp4" poster="video1-poster.jpg" autoplay muted loop playsinline></video>
+  <button class="mute-btn" onclick="toggleMute('lightVideo1')">Unmute 🔊</button>
+  <a href="#">Close ✖</a>
+</div>
+<div id="vid2" class="lightbox">
+  <video id="lightVideo2" src="Parliament fire.mp4" poster="video2-poster.jpg" autoplay muted loop playsinline></video>
+  <button class="mute-btn" onclick="toggleMute('lightVideo2')">Unmute 🔊</button>
+  <a href="#">Close ✖</a>
+</div>
+<div id="vid3" class="lightbox">
+  <video id="lightVideo3" src="Drone View.mp4" poster="video3-poster.jpg" autoplay muted loop playsinline></video>
+  <button class="mute-btn" onclick="toggleMute('lightVideo3')">Unmute 🔊</button>
+  <a href="#">Close ✖</a>
+</div>
+
+<footer>
+  <div>© 2025 · Prepared & Presented by <strong>Biraj Subedi</strong></div>
+  <div class="social">
+    <a href="https://www.facebook.com/share/1BMtk3WKir/" target="_blank">Facebook</a> |
+    <a href="https://twitter.com/yourprofile" target="_blank">Twitter</a> |
+    <a href="https://www.instagram.com/biraj.subedi_?igsh=NjNpdDgxN25zMGU2" target="_blank">Instagram</a> |
+    <a href="mailto:birajbiraj321@gmail.com">Email</a>
+  </div>
+</footer>
+
+<script>
+// Mute/unmute buttons
+function toggleMute(videoId){
+  const vid = document.getElementById(videoId);
+  const btn = document.querySelector(`#${videoId} ~ .mute-btn`);
+  if(vid.muted){
+    vid.muted = false;
+    btn.textContent = 'Mute 🔇';
+  } else {
+    vid.muted = true;
+    btn.textContent = 'Unmute 🔊';
+  }
+}
+
+// Auto unmute when lightbox opens, auto mute when closes
+document.querySelectorAll('.lightbox').forEach(lightbox => {
+  const video = lightbox.querySelector('video');
+
+  window.addEventListener('hashchange', () => {
+    if(window.location.hash === `#${lightbox.id}`){
+      // Lightbox opened → unmute video
+      if(video){
+        video.muted = false;
+        const btn = lightbox.querySelector('.mute-btn');
+        if(btn) btn.textContent = 'Mute 🔇';
+      }
+    } else {
+      // Lightbox closed → mute video
+      if(video){
+        video.muted = true;
+        const btn = lightbox.querySelector('.mute-btn');
+        if(btn) btn.textContent = 'Unmute 🔊';
+      }
+    }
+  });
+});
+</script>
+
+</body>
+</html>
